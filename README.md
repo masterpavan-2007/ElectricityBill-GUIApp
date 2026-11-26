@@ -1,6 +1,4 @@
-# Electricity Bill Calculator (Java Swing)
-
-CIE-2 Activity-6 – OOP GUI Application, S.Y. B.Tech (IT)
+# Electricity Bill Calculator
 
 ## About
 A desktop GUI application that calculates an electricity bill from the units consumed, using slab-based tariffs for Residential and Commercial consumers. Every calculation is added to a bill history table.
